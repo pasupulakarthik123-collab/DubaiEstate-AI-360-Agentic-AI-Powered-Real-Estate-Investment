@@ -2,6 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
+
 DATA_DIR = Path("DataSets")
 PARTS = [
     DATA_DIR / "dubai_transactions_2026_part_1.csv",
